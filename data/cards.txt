@@ -1,0 +1,6 @@
+001|Hidrokid|Lendária|O guardião da determinação
+002|HidroFire|Épica|O poder das chamas
+003|Isabella|Rara|Uma amiga de longa data
+004|DG|Incomum|Um personagem do Mundo Hidrokid
+005|Bloomie|Rara|Uma presença especial
+006|Silver|Épica|Um aliado de coração brilhante
